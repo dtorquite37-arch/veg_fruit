@@ -1,0 +1,161 @@
+date,week_start,market,province,commodity_group,commodity,specification,unit,low_price,high_price,prevailing_price,average_price,available,flag_order,flag_avg,source_file
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Avocado,,kg,120.0,150.0,150.0,138.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Cardava),,kg,19.0,20.0,19.0,19.4,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Lakatan),8-10 pcs/kg,kg,60.0,70.0,67.5,66.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Latundan),10-12 pcs/kg,kg,30.0,40.0,30.0,34.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Saba),,kg,19.0,20.0,19.0,19.4,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Calamansi,,kg,80.0,100.0,85.0,88.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Guyabano,,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit,,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,"Jackfruit (Ripe, medium slice)",per piece,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit (Unripe),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Mango (Carabao),3-4 pcs/kg,kg,120.0,140.0,125.0,128.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Melon,,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Papaya,2-3 pcs,kg,40.0,50.0,40.0,44.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Pomelo,,kg,120.0,150.0,135.0,135.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Fruits,Watermelon,,kg,40.0,40.0,40.0,40.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Baguio Beans (Habitchuelas),,kg,70.0,120.0,100.0,96.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Green),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Red),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bottle Gourd (Upo),,kg,40.0,70.0,60.0,56.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Broccoli,,kg,150.0,200.0,200.0,182.5,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Rare Ball),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Scorpio),750 g-1 kg/head,kg,60.0,90.0,80.0,76.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Wonder Ball),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Carrots,8-10 pcs/kg,kg,80.0,90.0,80.0,84.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cauliflower,,kg,150.0,200.0,200.0,182.5,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Celery,,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Chayote,,kg,15.0,25.0,25.0,22.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cucumber,,kg,40.0,50.0,40.0,43.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Green Ice),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Iceberg),,kg,180.0,200.0,200.0,192.5,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Romaine),,kg,,,,,0,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Okra,,kg,70.0,80.0,75.0,75.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Pechay (Baguio),,kg,60.0,90.0,60.0,72.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Highland Vegetables,White Potato,10-12 pcs/kg,kg,120.0,150.0,120.0,126.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Ampalaya,4-5 pcs/kg,kg,60.0,90.0,90.0,78.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Eggplant,3-4 small bundles,kg,60.0,80.0,60.0,66.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Pechay (Native),3-4 small bundles,kg,80.0,120.0,100.0,100.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Sitao,3-4 small bundles,kg,60.0,80.0,80.0,74.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Squash (Suprema),,kg,35.0,50.0,45.0,43.0,1,0,0,2025-05-06.txt
+2025-05-06,2025-05-05,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Tomato,15-18 pcs/kg,kg,50.0,80.0,50.0,62.0,1,0,0,2025-05-06.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Avocado,,kg,120.0,120.0,120.0,120.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Cardava),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Lakatan),8-10 pcs/kg,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Latundan),10-12 pcs/kg,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Saba),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Calamansi,,kg,40.0,45.0,45.0,43.75,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Guyabano,,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit,,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,"Jackfruit (Ripe, medium slice)",per piece,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit (Unripe),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Mango (Carabao),3-4 pcs/kg,kg,120.0,120.0,120.0,120.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Melon,,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Papaya,2-3 pcs,kg,40.0,40.0,40.0,40.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Pomelo,,kg,150.0,150.0,150.0,150.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Fruits,Watermelon,,kg,40.0,40.0,40.0,40.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Baguio Beans (Habitchuelas),,kg,100.0,120.0,110.0,110.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Green),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Red),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bottle Gourd (Upo),,kg,50.0,70.0,50.0,55.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Broccoli,,kg,300.0,300.0,300.0,300.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Rare Ball),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Scorpio),750 g-1 kg/head,kg,90.0,110.0,90.0,97.5,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Wonder Ball),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Carrots,8-10 pcs/kg,kg,100.0,120.0,120.0,115.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cauliflower,,kg,300.0,300.0,300.0,300.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Celery,,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Chayote,,kg,20.0,25.0,22.5,22.5,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cucumber,,kg,50.0,60.0,60.0,57.5,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Green Ice),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Iceberg),,kg,200.0,200.0,200.0,200.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Romaine),,kg,,,,,0,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Okra,,kg,70.0,80.0,75.0,75.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Pechay (Baguio),,kg,90.0,110.0,90.0,97.5,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Highland Vegetables,White Potato,10-12 pcs/kg,kg,100.0,130.0,115.0,115.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Ampalaya,4-5 pcs/kg,kg,90.0,115.0,100.0,101.25,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Eggplant,3-4 small bundles,kg,60.0,70.0,65.0,65.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Pechay (Native),3-4 small bundles,kg,110.0,120.0,115.0,115.0,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Sitao,3-4 small bundles,kg,40.0,85.0,85.0,67.5,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Squash (Suprema),,kg,25.0,30.0,30.0,28.75,1,0,0,2025-07-07.txt
+2025-07-07,2025-07-07,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Tomato,15-18 pcs/kg,kg,45.0,60.0,60.0,56.25,1,0,0,2025-07-07.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Avocado,,kg,120.0,120.0,120.0,120.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Cardava),,kg,18.0,20.0,19.0,19.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Lakatan),8-10 pcs/kg,kg,50.0,65.0,57.5,57.5,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Latundan),10-12 pcs/kg,kg,30.0,40.0,35.0,35.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Saba),,kg,18.0,20.0,19.0,19.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Calamansi,,kg,30.0,40.0,40.0,36.67,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Guyabano,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,"Jackfruit (Ripe, medium slice)",per piece,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit (Unripe),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Mango (Carabao),3-4 pcs/kg,kg,130.0,130.0,130.0,130.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Melon,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Papaya,2-3 pcs,kg,40.0,40.0,40.0,40.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Pomelo,,kg,150.0,150.0,150.0,150.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Fruits,Watermelon,,kg,40.0,40.0,40.0,40.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Baguio Beans (Habitchuelas),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Green),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Red),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bottle Gourd (Upo),,kg,50.0,50.0,50.0,50.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Broccoli,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Rare Ball),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Scorpio),750 g-1 kg/head,kg,90.0,130.0,90.0,103.33,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Wonder Ball),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Carrots,8-10 pcs/kg,kg,100.0,150.0,110.0,120.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cauliflower,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Celery,,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Chayote,,kg,30.0,30.0,30.0,30.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cucumber,,kg,40.0,60.0,40.0,46.67,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Green Ice),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Iceberg),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Romaine),,kg,,,,,0,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Okra,,kg,70.0,70.0,70.0,70.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Pechay (Baguio),,kg,90.0,130.0,90.0,103.33,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Highland Vegetables,White Potato,10-12 pcs/kg,kg,100.0,120.0,120.0,113.33,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Ampalaya,4-5 pcs/kg,kg,90.0,120.0,90.0,100.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Eggplant,3-4 small bundles,kg,50.0,60.0,55.0,55.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Pechay (Native),3-4 small bundles,kg,90.0,120.0,100.0,103.33,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Sitao,3-4 small bundles,kg,70.0,70.0,70.0,70.0,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Squash (Suprema),,kg,30.0,40.0,30.0,33.33,1,0,0,2025-07-18.txt
+2025-07-18,2025-07-14,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Tomato,15-18 pcs/kg,kg,40.0,45.0,45.0,43.33,1,0,0,2025-07-18.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Avocado,,kg,120.0,130.0,120.0,122.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Cardava),,kg,18.0,20.0,18.0,18.8,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Lakatan),8-10 pcs/kg,kg,50.0,60.0,55.0,55.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Latundan),10-12 pcs/kg,kg,30.0,40.0,35.0,35.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Banana (Saba),,kg,18.0,20.0,18.0,18.8,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Calamansi,,kg,40.0,50.0,40.0,42.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Guyabano,,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit,,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,"Jackfruit (Ripe, medium slice)",per piece,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Jackfruit (Unripe),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Mango (Carabao),3-4 pcs/kg,kg,120.0,130.0,120.0,124.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Melon,,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Papaya,2-3 pcs,kg,40.0,50.0,40.0,42.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Pomelo,,kg,100.0,150.0,125.0,126.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Fruits,Watermelon,,kg,40.0,45.0,40.0,41.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Baguio Beans (Habitchuelas),,kg,100.0,120.0,110.0,110.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Green),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bell Pepper (Red),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Bottle Gourd (Upo),,kg,45.0,60.0,60.0,55.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Broccoli,,kg,200.0,250.0,225.0,225.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Rare Ball),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Scorpio),750 g-1 kg/head,kg,90.0,120.0,110.0,106.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cabbage (Wonder Ball),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Carrots,8-10 pcs/kg,kg,130.0,150.0,150.0,142.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cauliflower,,kg,200.0,250.0,225.0,225.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Celery,,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Chayote,,kg,20.0,30.0,20.0,23.75,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Cucumber,,kg,40.0,60.0,60.0,51.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Green Ice),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Iceberg),,kg,200.0,250.0,225.0,225.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Lettuce (Romaine),,kg,,,,,0,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Okra,,kg,70.0,80.0,80.0,76.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,Pechay (Baguio),,kg,90.0,120.0,120.0,110.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Highland Vegetables,White Potato,10-12 pcs/kg,kg,80.0,120.0,120.0,108.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Ampalaya,4-5 pcs/kg,kg,90.0,120.0,100.0,102.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Eggplant,3-4 small bundles,kg,50.0,70.0,60.0,60.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Pechay (Native),3-4 small bundles,kg,100.0,129.0,100.0,109.8,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Sitao,3-4 small bundles,kg,60.0,80.0,70.0,70.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Squash (Suprema),,kg,30.0,50.0,35.0,38.0,1,0,0,2025-07-23.txt
+2025-07-23,2025-07-21,San Francisco Public Market,Agusan del Sur,Lowland Vegetables,Tomato,15-18 pcs/kg,kg,40.0,50.0,50.0,48.0,1,0,0,2025-07-23.txt
